@@ -1967,6 +1967,7 @@ _Related: [Software Development - IDE & Tools](#software-development---ide--tool
 
 An [integrated development environment (IDE)](https://en.wikipedia.org/wiki/Integrated_development_environment) is a software application that provides comprehensive facilities to computer programmers for software development.
 
+- [ToolBox](https://github.com/abczzy2011-lab/toolbox) - 27 free offline web-based utilities, pure browser execution, no registration or data upload. `MIT` `TypeScript/Next.js`
 _Related: [Software Development - Low Code](#software-development---low-code)_
 
 - [Atheos](https://www.atheos.io) - Web-based IDE framework with a small footprint and minimal requirements, continued from Codiad. ([Source Code](https://github.com/Atheos/Atheos)) `MIT` `PHP/Docker`
